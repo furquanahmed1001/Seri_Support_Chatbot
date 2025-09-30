@@ -1,0 +1,447 @@
+2025-09-26 11:18:10,101 - INFO - Logging configured. Log file: support_bot_log.txt
+2025-09-26 11:19:14,424 - INFO - Sample faq.txt created for demo.
+2025-09-26 11:19:33,000 - INFO - Initializing SupportBotAgent with document: faq.txt
+2025-09-26 11:19:33,008 - INFO - Document loaded (chars=408)
+2025-09-26 11:19:33,008 - INFO - Split into 3 sections
+2025-09-26 11:19:33,008 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-09-26 11:19:33,026 - INFO - Use pytorch device_name: cpu
+2025-09-26 11:19:33,026 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 11:19:38,125 - INFO - Creating embeddings for document sections...
+2025-09-26 11:19:38,871 - INFO - Loading QA model pipeline: distilbert-base-uncased-distilled-squad
+2025-09-26 11:19:39,319 - INFO - SupportBotAgent initialized successfully.
+2025-09-26 11:19:39,319 - INFO - Processing query: How do I reset my password?
+2025-09-26 11:19:39,359 - INFO - find_relevant_sections: query='How do I reset my password?' top_scores=[0.7686688303947449]
+2025-09-26 11:19:39,951 - INFO - QA produced answer (score=0.769): go to the login page
+2025-09-26 11:19:39,951 - INFO - Initial response for 'How do I reset my password?': go to the login page
+2025-09-26 11:19:39,951 - INFO - Simulated feedback: too vague
+2025-09-26 11:19:39,951 - INFO - Adjusting response for feedback=too vague
+2025-09-26 11:19:39,992 - INFO - find_relevant_sections: query='How do I reset my password?' top_scores=[0.7686688303947449]
+2025-09-26 11:19:39,994 - INFO - Updated response (iter 1) for 'How do I reset my password?': go to the login page
+
+More details: Resetting Your Password To reset your password, go to the login page and click "Forgot Password." Enter your email and follow the link sent to you....
+2025-09-26 11:19:39,995 - INFO - Simulated feedback: good
+2025-09-26 11:19:39,997 - INFO - Feedback good; stopping iterations for query: How do I reset my password?
+2025-09-26 11:19:39,998 - INFO - Processing query: What's the refund policy?
+2025-09-26 11:19:40,031 - INFO - find_relevant_sections: query='What's the refund policy?' top_scores=[0.6208406090736389]
+2025-09-26 11:19:40,121 - INFO - QA produced answer (score=0.621): We offer refunds within 30 days of purchase
+2025-09-26 11:19:40,123 - INFO - Initial response for 'What's the refund policy?': We offer refunds within 30 days of purchase
+2025-09-26 11:19:40,124 - INFO - Simulated feedback: good
+2025-09-26 11:19:40,125 - INFO - Feedback good; stopping iterations for query: What's the refund policy?
+2025-09-26 11:19:40,126 - INFO - Processing query: How do I contact support?
+2025-09-26 11:19:40,196 - INFO - find_relevant_sections: query='How do I contact support?' top_scores=[0.730145275592804]
+2025-09-26 11:19:40,287 - INFO - QA produced answer (score=0.730): Email us at support@example.com
+2025-09-26 11:19:40,287 - INFO - Initial response for 'How do I contact support?': Email us at support@example.com
+2025-09-26 11:19:40,287 - INFO - Simulated feedback: too vague
+2025-09-26 11:19:40,287 - INFO - Adjusting response for feedback=too vague
+2025-09-26 11:19:40,324 - INFO - find_relevant_sections: query='How do I contact support?' top_scores=[0.730145275592804]
+2025-09-26 11:19:40,326 - INFO - Updated response (iter 1) for 'How do I contact support?': Email us at support@example.com
+
+More details: Contacting Support Email us at support@example.com or call 1-800-555-1234 during business hours (9 AM - 5 PM EST)....
+2025-09-26 11:19:40,327 - INFO - Simulated feedback: too vague
+2025-09-26 11:19:40,328 - INFO - Adjusting response for feedback=too vague
+2025-09-26 11:19:40,361 - INFO - find_relevant_sections: query='How do I contact support?' top_scores=[0.730145275592804]
+2025-09-26 11:19:40,362 - INFO - Updated response (iter 2) for 'How do I contact support?': Email us at support@example.com
+
+More details: Contacting Support Email us at support@example.com or call 1-800-555-1234 during business hours (9 AM - 5 PM EST)....
+
+More details: Contacting Support Email us at support@example.com or call 1-800-555-1234 during business hours (9 AM - 5 PM EST)....
+2025-09-26 11:19:40,364 - INFO - Processing query: How do I fly to the moon?
+2025-09-26 11:19:40,395 - INFO - find_relevant_sections: query='How do I fly to the moon?' top_scores=[0.01596681959927082]
+2025-09-26 11:19:40,397 - INFO - Top similarity 0.0160 below threshold 0.2000 -> out of scope
+2025-09-26 11:19:40,400 - INFO - Initial response for 'How do I fly to the moon?': I don’t have enough information to answer that.
+2025-09-26 11:19:40,401 - INFO - Simulated feedback: too vague
+2025-09-26 11:19:40,402 - INFO - Adjusting response for feedback=too vague
+2025-09-26 11:19:40,443 - INFO - find_relevant_sections: query='How do I fly to the moon?' top_scores=[0.01596681959927082]
+2025-09-26 11:19:40,445 - INFO - Updated response (iter 1) for 'How do I fly to the moon?': I don’t have enough information to answer that.
+
+More details: Resetting Your Password To reset your password, go to the login page and click "Forgot Password." Enter your email and follow the link sent to you....
+2025-09-26 11:19:40,448 - INFO - Simulated feedback: not helpful
+2025-09-26 11:19:40,449 - INFO - Adjusting response for feedback=not helpful
+2025-09-26 11:19:40,451 - INFO - Re-running QA with augmented query.
+2025-09-26 11:19:40,517 - INFO - find_relevant_sections: query='How do I fly to the moon?' top_scores=[0.01596681959927082]
+2025-09-26 11:19:40,614 - INFO - Updated response (iter 2) for 'How do I fly to the moon?': login page
+2025-09-26 17:11:33,372 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-26 17:11:33,394 - INFO - Use pytorch device_name: cpu
+2025-09-26 17:11:33,394 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 18:09:28,074 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-26 18:09:28,151 - INFO - Use pytorch device_name: cpu
+2025-09-26 18:09:28,151 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 22:43:00,033 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-26 22:43:00,051 - INFO - Use pytorch device_name: cpu
+2025-09-26 22:43:00,051 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 23:09:33,216 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-26 23:09:33,278 - INFO - Use pytorch device_name: cpu
+2025-09-26 23:09:33,279 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 23:09:59,944 - INFO - Relevant section found (score=0.68): opportunities? A: Depending on the role and project requirements, Capgemini offe...
+2025-09-26 23:10:26,407 - INFO - Relevant section found (score=0.27): sulting, technology, outsourcing, and professional services. It is also known fo...
+2025-09-26 23:10:40,688 - INFO - Relevant section found (score=0.71): e to explore open opportunities and apply online. Q: Does Capgemini hire fresh g...
+2025-09-26 23:11:06,697 - INFO - Relevant section found (score=0.72): e to explore open opportunities and apply online. Q: Does Capgemini hire fresh g...
+2025-09-26 23:24:40,004 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-26 23:24:40,054 - INFO - Use pytorch device_name: cpu
+2025-09-26 23:24:40,054 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-26 23:24:55,897 - INFO - Best section score for query 'how should i contact capgemini': 0.66
+2025-09-26 23:24:55,899 - INFO - Most relevant section: opportunities? A: Depending on the role and project requirements, Capgemini offe... (score=0.66)
+2025-09-26 23:24:55,903 - INFO - Returning full relevant section from PDF.
+2025-09-26 23:25:33,439 - INFO - Best section score for query 'how do i get a job at nasa': 0.26
+2025-09-26 23:25:33,441 - INFO - Most relevant section: sulting, technology, outsourcing, and professional services. It is also known fo... (score=0.26)
+2025-09-26 23:25:33,443 - INFO - Returning full relevant section from PDF.
+2025-09-27 00:06:37,493 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-27 00:06:37,538 - INFO - Use pytorch device_name: cpu
+2025-09-27 00:06:37,538 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 00:07:14,951 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-27 00:07:14,971 - INFO - Use pytorch device_name: cpu
+2025-09-27 00:07:14,971 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 14:03:02,244 - INFO - Initializing with document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-27 14:03:02,289 - INFO - Use pytorch device_name: cpu
+2025-09-27 14:03:02,289 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 14:03:17,917 - INFO - Best section score for query 'about capgemini': 0.67
+2025-09-27 14:03:17,919 - INFO - Most relevant section: Q: Where is Capgemini headquartered? A: Capgemini’s global headquarters is locat... (score=0.67)
+2025-09-27 14:03:18,546 - INFO - Returning QA pipeline answer from section.
+2025-09-27 14:03:44,774 - INFO - Best section score for query 'how should i contact capgemini': 0.66
+2025-09-27 14:03:44,776 - INFO - Most relevant section: opportunities? A: Depending on the role and project requirements, Capgemini offe... (score=0.66)
+2025-09-27 14:03:44,872 - INFO - Returning QA pipeline answer from section.
+2025-09-27 14:04:04,950 - INFO - Best section score for query 'work culture at capgemini': 0.76
+2025-09-27 14:04:04,952 - INFO - Most relevant section: e to explore open opportunities and apply online. Q: Does Capgemini hire fresh g... (score=0.76)
+2025-09-27 14:04:05,073 - INFO - Returning QA pipeline answer from section.
+2025-09-27 14:04:29,698 - INFO - Best section score for query 'does capgemini hire fresh graduates': 0.72
+2025-09-27 14:04:29,701 - INFO - Most relevant section: e to explore open opportunities and apply online. Q: Does Capgemini hire fresh g... (score=0.72)
+2025-09-27 14:04:29,818 - INFO - Returning QA pipeline answer from section.
+2025-09-27 14:34:04,373 - INFO - Loading PDF: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-27 14:34:04,384 - INFO - Use pytorch device_name: cpu
+2025-09-27 14:34:04,384 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 14:34:47,850 - INFO - Best section score=0.665
+2025-09-27 14:35:10,280 - INFO - Best section score=0.694
+2025-09-27 14:35:45,873 - INFO - Best section score=0.672
+2025-09-27 14:36:28,987 - INFO - Best section score=0.637
+2025-09-27 14:37:01,839 - INFO - Best section score=0.754
+2025-09-27 15:33:56,090 - INFO - Loading PDF: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-27 15:33:56,241 - INFO - Use pytorch device_name: cpu
+2025-09-27 15:33:56,244 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 15:43:05,285 - INFO - Best section score=0.573
+2025-09-27 15:46:14,625 - INFO - Best section score=0.710
+2025-09-27 15:47:19,196 - INFO - Best section score=0.669
+2025-09-27 15:49:06,510 - INFO - Best section score=0.742
+2025-09-27 15:49:41,886 - INFO - Best section score=0.582
+2025-09-27 16:02:18,485 - INFO - Loading PDF: Serri Doc.pdf
+2025-09-27 16:02:18,709 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-09-27 16:02:19,002 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-09-27 16:02:19,126 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-09-27 16:02:26,865 - INFO - Use pytorch device_name: cpu
+2025-09-27 16:02:26,865 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-27 16:04:03,809 - INFO - Best section score=0.474
+2025-09-27 16:04:32,912 - INFO - Best section score=0.572
+2025-09-27 16:09:20,594 - INFO - Best section score=0.570
+2025-09-28 12:39:46,924 - INFO - Use pytorch device_name: cpu
+2025-09-28 12:39:46,924 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 12:39:52,249 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 12:39:52,249 - INFO - Processing query: What is the objective of the assignment?
+2025-09-28 12:39:52,291 - INFO - Feedback received: too vague
+2025-09-28 12:39:52,326 - INFO - Feedback received: too vague
+2025-09-28 12:39:52,382 - INFO - Processing query: Which NLP model should be used?
+2025-09-28 12:39:54,918 - INFO - Feedback received: not helpful
+2025-09-28 12:39:56,818 - INFO - Feedback received: not helpful
+2025-09-28 12:39:58,798 - INFO - Processing query: What is the refund policy?
+2025-09-28 12:39:58,837 - INFO - Feedback received: good
+2025-09-28 12:47:26,441 - INFO - Use pytorch device_name: cpu
+2025-09-28 12:47:26,442 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 12:47:31,104 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 12:56:41,395 - INFO - Use pytorch device_name: cpu
+2025-09-28 12:56:41,395 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 12:56:45,216 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 13:00:17,473 - INFO - Use pytorch device_name: cpu
+2025-09-28 13:00:17,473 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 13:00:22,028 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 13:13:51,487 - INFO - Use pytorch device_name: cpu
+2025-09-28 13:13:51,487 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 13:13:55,427 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 13:14:28,583 - INFO - Use pytorch device_name: cpu
+2025-09-28 13:14:28,583 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 13:14:32,921 - INFO - Loaded document: ML Assignment (1).pdf
+2025-09-28 13:33:40,691 - INFO - Use pytorch device_name: cpu
+2025-09-28 13:33:40,691 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 13:33:49,487 - INFO - Loaded document: Serri Doc.pdf
+2025-09-28 13:40:01,836 - INFO - Use pytorch device_name: cpu
+2025-09-28 13:40:01,836 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 13:40:14,970 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf
+2025-09-28 13:40:37,549 - INFO - Query: Role & Objective | Matches found: 1
+2025-09-28 13:41:11,000 - INFO - Query: Tone & Personality | Matches found: 0
+2025-09-28 13:41:30,987 - INFO - Query: Serri AI Chatbot - Detailed Conversation Flows | Matches found: 1
+2025-09-28 13:41:53,497 - INFO - Query: Greeting & Introduction | Matches found: 1
+2025-09-28 23:52:59,915 - INFO - Use pytorch device_name: cpu
+2025-09-28 23:52:59,915 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-28 23:53:16,415 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf | chunks: 8558
+2025-09-28 23:53:49,786 - INFO - Query: 'Role & Objective:' | Matches: 3 | Top score: 0.7563
+2025-09-28 23:54:11,352 - INFO - Query: 'Greeting & Introduction' | Matches: 3 | Top score: 0.7377
+2025-09-29 00:15:40,143 - INFO - Use pytorch device_name: cpu
+2025-09-29 00:15:40,143 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 00:15:50,770 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf | chunks: 66
+2025-09-29 00:18:04,146 - INFO - Use pytorch device_name: cpu
+2025-09-29 00:18:04,146 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 00:18:13,386 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf | chunks: 66
+2025-09-29 00:32:24,431 - INFO - Use pytorch device_name: cpu
+2025-09-29 00:32:24,431 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 00:32:52,246 - INFO - Loaded PDF: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf | Paragraphs: 38
+2025-09-29 00:39:10,444 - INFO - Use pytorch device_name: cpu
+2025-09-29 00:39:10,444 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 00:39:20,244 - INFO - Loaded PDF: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf | Chunks: 73
+2025-09-29 10:38:35,902 - INFO - Document split into 10 sections.
+2025-09-29 10:38:35,902 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 10:38:35,902 - INFO - Use pytorch device_name: cpu
+2025-09-29 10:38:35,902 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:38:42,651 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 10:38:43,156 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 10:39:15,666 - INFO - Query received: How can I contact Capgemini?
+2025-09-29 10:39:15,728 - INFO - Best similarity score: 0.8483 for section 8
+2025-09-29 10:39:16,364 - INFO - Feedback received: not helpful
+2025-09-29 10:39:16,364 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 10:39:16,392 - INFO - Best similarity score: 0.8483 for section 8
+2025-09-29 10:39:16,483 - INFO - Feedback received: too vague
+2025-09-29 10:39:16,483 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 10:39:16,511 - INFO - Best similarity score: 0.8483 for section 8
+2025-09-29 10:40:02,800 - INFO - Document split into 10 sections.
+2025-09-29 10:40:02,800 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 10:40:02,804 - INFO - Use pytorch device_name: cpu
+2025-09-29 10:40:02,804 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:40:08,397 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 10:40:09,427 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 10:40:16,854 - INFO - Query received: Does Capgemini provide remote work opportunities?
+2025-09-29 10:40:16,882 - INFO - Best similarity score: 0.8269 for section 7
+2025-09-29 10:40:16,987 - INFO - Feedback received: good
+2025-09-29 10:43:39,347 - INFO - Document split into 10 sections.
+2025-09-29 10:43:39,347 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 10:43:39,351 - INFO - Use pytorch device_name: cpu
+2025-09-29 10:43:39,351 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:43:46,964 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 10:43:47,562 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 10:43:59,597 - INFO - Query received: Does Capgemini provide remote work opportunities?
+2025-09-29 10:43:59,631 - INFO - Best similarity score: 0.8269 for section 7
+2025-09-29 10:43:59,738 - INFO - Feedback received: good
+2025-09-29 10:44:16,631 - INFO - Query received: Does Capgemini hire fresh graduates?
+2025-09-29 10:44:16,657 - INFO - Best similarity score: 0.7282 for section 5
+2025-09-29 10:44:16,762 - INFO - Feedback received: too vague
+2025-09-29 10:44:16,762 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 10:44:16,792 - INFO - Best similarity score: 0.7282 for section 5
+2025-09-29 10:44:16,793 - INFO - Feedback received: good
+2025-09-29 10:44:59,784 - INFO - Query received: Who are Capgemini’s clients?
+2025-09-29 10:44:59,811 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 10:44:59,899 - INFO - Feedback received: not helpful
+2025-09-29 10:44:59,899 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 10:44:59,929 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 10:45:00,046 - INFO - Feedback received: not helpful
+2025-09-29 10:45:00,046 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 10:45:00,089 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 10:45:46,912 - INFO - Query received: What is the work culture like at Capgemini?
+2025-09-29 10:45:46,943 - INFO - Best similarity score: 0.7986 for section 6
+2025-09-29 10:45:47,045 - INFO - Feedback received: not helpful
+2025-09-29 10:45:47,046 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 10:45:47,082 - INFO - Best similarity score: 0.7986 for section 6
+2025-09-29 10:45:47,182 - INFO - Feedback received: good
+2025-09-29 10:47:16,875 - INFO - Document split into 2751 sections.
+2025-09-29 10:47:16,875 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf
+2025-09-29 10:47:16,875 - INFO - Use pytorch device_name: cpu
+2025-09-29 10:47:16,875 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 10:47:24,983 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 10:47:25,430 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 10:47:39,167 - INFO - Query received: Greeting & Introduction
+2025-09-29 10:47:39,207 - INFO - Best similarity score: 0.7377 for section 98
+2025-09-29 10:47:39,267 - INFO - Feedback received: too vague
+2025-09-29 10:47:39,267 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 10:47:39,310 - INFO - Best similarity score: 0.7377 for section 98
+2025-09-29 10:47:39,310 - INFO - Feedback received: too vague
+2025-09-29 10:47:39,310 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 10:47:39,340 - INFO - Best similarity score: 0.7377 for section 98
+2025-09-29 10:47:56,363 - INFO - Query received: Lead Qualification Flow
+2025-09-29 10:47:56,390 - INFO - Best similarity score: 0.5799 for section 127
+2025-09-29 10:47:56,451 - INFO - Feedback received: good
+2025-09-29 10:48:12,110 - INFO - Query received: Industry & Business Type
+2025-09-29 10:48:12,150 - INFO - Best similarity score: 0.6869 for section 140
+2025-09-29 10:48:12,209 - INFO - Feedback received: not helpful
+2025-09-29 10:48:12,209 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 10:48:12,240 - INFO - Best similarity score: 0.6869 for section 140
+2025-09-29 10:48:12,307 - INFO - Feedback received: good
+2025-09-29 11:21:21,054 - INFO - Document split into 10 sections.
+2025-09-29 11:21:21,054 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 11:21:21,054 - INFO - Use pytorch device_name: cpu
+2025-09-29 11:21:21,054 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 11:21:27,494 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 11:21:28,093 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 11:21:44,379 - INFO - Query received: Does Capgemini provide remote work opportunities?
+2025-09-29 11:21:44,411 - INFO - Best similarity score: 0.8269 for section 7
+2025-09-29 11:21:44,411 - INFO - Feedback received: too vague
+2025-09-29 11:21:44,411 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 11:21:44,438 - INFO - Best similarity score: 0.8269 for section 7
+2025-09-29 11:21:44,439 - INFO - Feedback received: good
+2025-09-29 11:22:11,169 - INFO - Query received: Who are Capgemini’s clients?
+2025-09-29 11:22:11,203 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 11:22:11,203 - INFO - Feedback received: too vague
+2025-09-29 11:22:11,203 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 11:22:11,228 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 11:22:11,230 - INFO - Feedback received: too vague
+2025-09-29 11:22:11,230 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 11:22:11,259 - INFO - Best similarity score: 0.8320 for section 4
+2025-09-29 11:22:29,020 - INFO - Query received: How can I apply for a job at Capgemini?
+2025-09-29 11:22:29,051 - INFO - Best similarity score: 0.7723 for section 5
+2025-09-29 11:22:29,051 - INFO - Feedback received: good
+2025-09-29 11:22:47,368 - INFO - Query received: How can I contact Capgemini?
+2025-09-29 11:22:47,407 - INFO - Best similarity score: 0.8483 for section 8
+2025-09-29 11:22:47,407 - INFO - Feedback received: too vague
+2025-09-29 11:22:47,407 - INFO - Adjusting response based on feedback: too vague
+2025-09-29 11:22:47,435 - INFO - Best similarity score: 0.8483 for section 8
+2025-09-29 11:22:47,436 - INFO - Feedback received: good
+2025-09-29 11:27:44,804 - INFO - Document split into 2751 sections.
+2025-09-29 11:27:44,804 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\Serri Doc.pdf
+2025-09-29 11:27:44,804 - INFO - Use pytorch device_name: cpu
+2025-09-29 11:27:44,804 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 11:27:55,167 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 11:27:55,576 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 11:28:02,686 - INFO - Query received: what is refund policy?
+2025-09-29 11:28:02,727 - INFO - Best similarity score: 0.7641 for section 944
+2025-09-29 11:28:02,728 - INFO - Feedback received: not helpful
+2025-09-29 11:28:02,728 - INFO - Adjusting response based on feedback: not helpful
+2025-09-29 11:28:02,756 - INFO - Best similarity score: 0.7641 for section 944
+2025-09-29 11:28:02,888 - INFO - Feedback received: good
+2025-09-29 11:28:17,774 - INFO - Query received: what is refund policy
+2025-09-29 11:28:17,803 - INFO - Best similarity score: 0.7152 for section 944
+2025-09-29 11:28:17,804 - INFO - Feedback received: good
+2025-09-29 11:42:31,337 - INFO - Document split into 10 sections.
+2025-09-29 11:42:31,337 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 11:42:31,348 - INFO - Use pytorch device_name: cpu
+2025-09-29 11:42:31,348 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 11:42:37,180 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 11:42:38,145 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 11:46:28,022 - INFO - Document split into 10 sections.
+2025-09-29 11:46:28,022 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 11:46:28,040 - INFO - Use pytorch device_name: cpu
+2025-09-29 11:46:28,040 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 11:46:33,478 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 11:46:34,282 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 13:37:04,304 - INFO - Document split into 10 sections.
+2025-09-29 13:37:04,304 - INFO - Loaded document: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf
+2025-09-29 13:37:04,317 - INFO - Use pytorch device_name: cpu
+2025-09-29 13:37:04,317 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 13:37:13,340 - INFO - SentenceTransformer loaded and section embeddings created.
+2025-09-29 13:37:14,215 - INFO - QA model loaded (distilbert-base-uncased-distilled-squad).
+2025-09-29 13:38:12,409 - ERROR - Document path does not exist: faq.pdf
+2025-09-29 13:38:27,421 - ERROR - Document path does not exist: faq.pdf
+2025-09-29 13:38:29,448 - ERROR - Document path does not exist: faq.pdf
+2025-09-29 13:38:30,827 - ERROR - Document path does not exist: faq.pdf
+2025-09-29 15:42:04,912 - INFO - Use pytorch device_name: cpu
+2025-09-29 15:42:04,912 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 15:42:20,032 - INFO - Received query: what is refund policy
+2025-09-29 15:59:40,794 - INFO - Use pytorch device_name: cpu
+2025-09-29 15:59:40,795 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 15:59:59,768 - INFO - Document loaded: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf with 1930 characters
+2025-09-29 16:00:44,576 - INFO - Received query: What is the work culture like at Capgemini?
+2025-09-29 16:00:44,622 - INFO - Generated answer: Work Culture & Policies Q: What is the work culture like at Capgemini?
+2025-09-29 16:00:44,622 - INFO - Feedback received: too vague
+2025-09-29 16:00:44,622 - INFO - Feedback received: good
+2025-09-29 16:00:54,993 - INFO - Received query: What is the work culture like at Capgemini?
+2025-09-29 16:00:55,019 - INFO - Generated answer: Work Culture & Policies Q: What is the work culture like at Capgemini?
+2025-09-29 16:00:55,023 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,023 - INFO - Feedback received: too vague
+2025-09-29 16:00:55,023 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: too vague
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:00:55,024 - INFO - Feedback received: not helpful
+2025-09-29 16:02:20,081 - INFO - Received query: How can I contact Capgemini?
+2025-09-29 16:02:20,117 - INFO - Generated answer: Contact & Support Q: How can I contact Capgemini?
+2025-09-29 16:02:20,117 - INFO - Feedback received: good
+2025-09-29 16:02:40,391 - INFO - Received query: How can I apply for a job at Capgemini?
+2025-09-29 16:02:40,419 - INFO - Generated answer: Careers at Capgemini Q: How can I apply for a job at Capgemini?
+2025-09-29 16:02:40,421 - INFO - Feedback received: too vague
+2025-09-29 16:02:40,421 - INFO - Feedback received: not helpful
+2025-09-29 16:02:40,421 - INFO - Feedback received: good
+2025-09-29 16:03:04,241 - INFO - Received query: What services does Capgemini provide?
+2025-09-29 16:03:04,282 - INFO - Generated answer: Services & Solutions Q: What services does Capgemini provide?
+2025-09-29 16:03:04,284 - INFO - Feedback received: not helpful
+2025-09-29 16:03:04,284 - INFO - Feedback received: not helpful
+2025-09-29 16:03:04,284 - INFO - Feedback received: not helpful
+2025-09-29 16:03:04,284 - INFO - Feedback received: not helpful
+2025-09-29 16:03:04,284 - INFO - Feedback received: good
+2025-09-29 16:03:20,805 - INFO - Received query: What is Capgemini?
+2025-09-29 16:03:20,839 - INFO - Generated answer: About Capgemini Q: What is Capgemini?
+2025-09-29 16:03:20,839 - INFO - Feedback received: good
+2025-09-29 16:03:25,667 - INFO - Received query: What is Capgemini?
+2025-09-29 16:03:25,697 - INFO - Generated answer: About Capgemini Q: What is Capgemini?
+2025-09-29 16:03:25,697 - INFO - Feedback received: good
+2025-09-29 16:31:55,623 - INFO - Use pytorch device_name: cpu
+2025-09-29 16:31:55,624 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 16:38:42,432 - INFO - Use pytorch device_name: cpu
+2025-09-29 16:38:42,432 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 16:38:58,443 - INFO - Document loaded: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf with 1930 characters
+2025-09-29 16:39:14,940 - INFO - Received query: What services does Capgemini provide?
+2025-09-29 16:39:15,001 - INFO - Generated answer: Services & Solutions Q: What services does Capgemini provide?
+2025-09-29 16:39:15,003 - INFO - Feedback received: not helpful
+2025-09-29 16:39:15,003 - INFO - Feedback received: too vague
+2025-09-29 16:39:15,003 - INFO - Feedback received: not helpful
+2025-09-29 16:39:15,003 - INFO - Feedback received: not helpful
+2025-09-29 16:39:15,003 - INFO - Feedback received: not helpful
+2025-09-29 16:39:15,003 - INFO - Feedback received: not helpful
+2025-09-29 16:39:15,003 - INFO - Feedback received: good
+2025-09-29 16:39:48,408 - INFO - Received query: How can I apply for a job at Capgemini?
+2025-09-29 16:39:48,470 - INFO - Generated answer: Careers at Capgemini Q: How can I apply for a job at Capgemini?
+2025-09-29 16:39:48,472 - INFO - Feedback received: not helpful
+2025-09-29 16:39:48,472 - INFO - Feedback received: not helpful
+2025-09-29 16:39:48,472 - INFO - Feedback received: not helpful
+2025-09-29 16:39:48,472 - INFO - Feedback received: too vague
+2025-09-29 16:39:48,472 - INFO - Feedback received: too vague
+2025-09-29 16:39:48,472 - INFO - Feedback received: too vague
+2025-09-29 16:39:48,472 - INFO - Feedback received: not helpful
+2025-09-29 16:39:48,472 - INFO - Feedback received: not helpful
+2025-09-29 16:39:48,472 - INFO - Feedback received: good
+2025-09-29 16:42:36,150 - INFO - Use pytorch device_name: cpu
+2025-09-29 16:42:36,150 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 16:44:48,556 - INFO - Use pytorch device_name: cpu
+2025-09-29 16:44:48,556 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 16:45:02,044 - INFO - Document loaded: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf with 1930 characters
+2025-09-29 16:45:15,853 - INFO - Received query: What services does Capgemini provide?
+2025-09-29 16:45:15,930 - INFO - Generated answer: A: Services & Solutions Q: What services does Capgemini provide? A: Capgemini offers services in consulting, technology, outsourcing, and professional services. A: Capgemini works with clients across multiple industries, including banking, insurance, telecommunications, energy, retail, automotive, and public sector organizations.
+2025-09-29 16:45:15,930 - INFO - Feedback received: not helpful
+2025-09-29 16:45:15,930 - INFO - Feedback received: not helpful
+2025-09-29 16:45:15,930 - INFO - Feedback received: good
+2025-09-29 16:45:44,003 - INFO - Received query: What is the work culture like at Capgemini?
+2025-09-29 16:45:44,071 - INFO - Generated answer: A: Work Culture & Policies Q: What is the work culture like at Capgemini? With over 360,000 employees in more than 50 countries, Capgemini helps organizations navigate their digital journeys. A: Capgemini promotes a culture of diversity, inclusion, and continuous learning.
+2025-09-29 16:45:44,071 - INFO - Feedback received: good
+2025-09-29 16:46:00,393 - INFO - Received query: Does Capgemini provide remote work opportunities?
+2025-09-29 16:46:00,459 - INFO - Generated answer: A: Q: Does Capgemini provide remote work opportunities? A: Depending on the role and project requirements, Capgemini offers flexible work arrangements, including hybrid and remote work options. A: Capgemini offers services in consulting, technology, outsourcing, and professional services.
+2025-09-29 16:46:00,459 - INFO - Feedback received: good
+2025-09-29 16:46:28,204 - INFO - Received query: When was Capgemini founded?
+2025-09-29 16:46:28,260 - INFO - Generated answer: A: Q: When was Capgemini founded? A: Capgemini was founded in 1967 in Grenoble, France by Serge Kampf. Q: Where is Capgemini headquartered?
+2025-09-29 16:46:28,262 - INFO - Feedback received: good
+2025-09-29 17:06:01,355 - INFO - Use pytorch device_name: cpu
+2025-09-29 17:06:01,355 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 17:06:14,493 - INFO - Document loaded: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf with 1930 characters
+2025-09-29 17:06:40,239 - INFO - Received query: What services does Capgemini provide?
+2025-09-29 17:06:40,335 - INFO - Generated answer: A: Services & Solutions Q: What services does Capgemini provide? A: Capgemini offers services in consulting, technology, outsourcing, and professional services. A: Capgemini works with clients across multiple industries, including banking, insurance, telecommunications, energy, retail, automotive, and public sector organizations.
+2025-09-29 17:06:40,335 - INFO - Feedback received: good
+2025-09-29 17:06:49,267 - INFO - Received query: What services does Capgemini provide?
+2025-09-29 17:06:49,331 - INFO - Generated answer: A: Services & Solutions Q: What services does Capgemini provide? A: Capgemini offers services in consulting, technology, outsourcing, and professional services. A: Capgemini works with clients across multiple industries, including banking, insurance, telecommunications, energy, retail, automotive, and public sector organizations.
+2025-09-29 17:06:49,331 - INFO - Feedback received: not helpful
+2025-09-29 17:06:49,331 - INFO - Feedback received: too vague
+2025-09-29 17:06:49,331 - INFO - Feedback received: too vague
+2025-09-29 17:06:49,331 - INFO - Feedback received: too vague
+2025-09-29 17:06:49,331 - INFO - Feedback received: not helpful
+2025-09-29 17:06:49,331 - INFO - Feedback received: too vague
+2025-09-29 17:06:49,331 - INFO - Feedback received: too vague
+2025-09-29 17:06:49,331 - INFO - Feedback received: good
+2025-09-29 17:07:09,940 - INFO - Received query: How can I apply for a job at Capgemini?
+2025-09-29 17:07:10,020 - INFO - Generated answer: A: Careers at Capgemini Q: How can I apply for a job at Capgemini? A: Interested candidates can visit the Capgemini Careers page on the official website to explore open opportunities and apply online. A: You can reach Capgemini via the Contact Us page on the official website or by visiting their offices across the globe.
+2025-09-29 17:07:10,021 - INFO - Feedback received: good
+2025-09-29 17:11:03,338 - INFO - Use pytorch device_name: cpu
+2025-09-29 17:11:03,338 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-29 17:11:47,066 - INFO - Document loaded: C:\Users\furqu\Desktop\Serri Assignment\capgemini_faq.pdf with 1930 characters
+2025-09-29 17:12:08,468 - INFO - Received query: How can I apply for a job at Capgemini?
+2025-09-29 17:12:08,534 - INFO - Generated answer: A: Careers at Capgemini Q: How can I apply for a job at Capgemini? A: Interested candidates can visit the Capgemini Careers page on the official website to explore open opportunities and apply online. A: You can reach Capgemini via the Contact Us page on the official website or by visiting their offices across the globe.
+2025-09-29 17:12:08,536 - INFO - Feedback received: not helpful
+2025-09-29 17:12:08,536 - INFO - Feedback received: too vague
+2025-09-29 17:12:08,536 - INFO - Feedback received: good
+2025-09-29 17:12:26,957 - INFO - Received query: What is the work culture like at Capgemini?
+2025-09-29 17:12:27,041 - INFO - Generated answer: A: Work Culture & Policies Q: What is the work culture like at Capgemini? With over 360,000 employees in more than 50 countries, Capgemini helps organizations navigate their digital journeys. A: Capgemini promotes a culture of diversity, inclusion, and continuous learning.
+2025-09-29 17:12:27,045 - INFO - Feedback received: too vague
+2025-09-29 17:12:27,045 - INFO - Feedback received: not helpful
+2025-09-29 17:12:27,045 - INFO - Feedback received: not helpful
+2025-09-29 17:12:27,045 - INFO - Feedback received: good
